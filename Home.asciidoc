@@ -3,3 +3,7 @@ Welcome to the Interview-Prepration-links wiki!
 Error Vs Exception In Java
 --------------------------
 https://javaconceptoftheday.com/difference-between-error-vs-exception-in-java/
+
+Java String intern()
+---------------------
+https://www.javatpoint.com/java-string-intern
