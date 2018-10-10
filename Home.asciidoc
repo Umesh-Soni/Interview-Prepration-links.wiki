@@ -11,3 +11,7 @@ https://www.javatpoint.com/java-string-intern
 Immutable class
 ---------------
 https://www.javatpoint.com/how-to-create-immutable-class
+
+ difference between == vs equals() in Java
+------------------------------------------
+https://stackoverflow.com/questions/7520432/what-is-the-difference-between-vs-equals-in-java
