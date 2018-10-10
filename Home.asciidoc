@@ -7,3 +7,7 @@ https://javaconceptoftheday.com/difference-between-error-vs-exception-in-java/
 Java String intern()
 ---------------------
 https://www.javatpoint.com/java-string-intern
+
+Immutable class
+-------------------
+https://www.javatpoint.com/how-to-create-immutable-class
