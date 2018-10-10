@@ -15,3 +15,7 @@ https://www.javatpoint.com/how-to-create-immutable-class
  difference between == vs equals() in Java
 ------------------------------------------
 https://stackoverflow.com/questions/7520432/what-is-the-difference-between-vs-equals-in-java
+
+Why String is immutable or final in Java
+----------------------------------------
+https://www.journaldev.com/802/string-immutable-final-java
