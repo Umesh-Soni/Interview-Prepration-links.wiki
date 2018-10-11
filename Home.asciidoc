@@ -19,3 +19,13 @@ https://stackoverflow.com/questions/7520432/what-is-the-difference-between-vs-eq
 Why String is immutable or final in Java
 ----------------------------------------
 https://www.journaldev.com/802/string-immutable-final-java
+
+Purpose of write static method java
+-----------------------------------
+Static methods in java belong to the class (not an instance of it). They use no instance variables and will usually take input from the parameters, perform actions on it, then return some result. ... A static method belongs to the class rather than object of a class.
+https://stackoverflow.com/questions/2671496/java-when-to-use-static-methods
+
+Does polymorphism applicable for static methods
+-----------------------------------------------
+Polymorphism and Static Methods. I know that polymorphism does not work with static methods, only to instance methods. And also that overriding doesn't work for static methods. Because c calls the m1 method, but it's static, so it can't override and it calls the method in class Mini instead of Car.
+https://stackoverflow.com/questions/13695999/polymorphism-and-static-methods
