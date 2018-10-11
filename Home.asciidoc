@@ -29,3 +29,7 @@ Does polymorphism applicable for static methods
 -----------------------------------------------
 Polymorphism and Static Methods. I know that polymorphism does not work with static methods, only to instance methods. And also that overriding doesn't work for static methods. Because c calls the m1 method, but it's static, so it can't override and it calls the method in class Mini instead of Car.
 https://stackoverflow.com/questions/13695999/polymorphism-and-static-methods
+
+Difference between comparator and comparable interface
+------------------------------------------------------
+https://www.javatpoint.com/difference-between-comparable-and-comparator
