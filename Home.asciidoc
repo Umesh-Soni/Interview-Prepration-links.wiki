@@ -34,9 +34,21 @@ Difference between comparator and comparable interface
 ------------------------------------------------------
 https://www.javatpoint.com/difference-between-comparable-and-comparator
 
+How to detact and remove dead lock condition
+--------------------------------------------
+
 @functional interface
-how to detact and remove dead lock condition
+---------------------
+https://www.geeksforgeeks.org/functional-interfaces-java/
+
 spring injection which is better
+--------------------------------
+https://www.javatpoint.com/difference-between-constructor-and-setter-injection
+
 spring jdbc 
+-----------
+https://www.javatpoint.com/spring-JdbcTemplate-tutorial
+
 procedure advantages and disadvantages
+
 jquary
