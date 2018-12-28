@@ -49,7 +49,7 @@ spring jdbc
 -----------
 https://www.javatpoint.com/spring-JdbcTemplate-tutorial
 
-difference between arraylist and linked list in java
+Difference between arraylist and linked list in java
 ----------------------------------------------------
 https://www.javatpoint.com/difference-between-arraylist-and-linkedlist
 
