@@ -49,8 +49,8 @@ spring jdbc
 -----------
 https://www.javatpoint.com/spring-JdbcTemplate-tutorial
 
-Difference between arraylist and linked list in java
-------------------------------------------------------
+difference between arraylist and linked list in java
+----------------------------------------------------
 https://www.javatpoint.com/difference-between-arraylist-and-linkedlist
 
 procedure advantages and disadvantages
