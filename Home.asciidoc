@@ -53,6 +53,10 @@ Difference between arraylist and linked list in java
 ----------------------------------------------------
 https://www.javatpoint.com/difference-between-arraylist-and-linkedlist
 
+What is invoked first, instance initializer block or constructor?
+------------
+https://www.javatpoint.com/instance-initializer-block
+
 procedure advantages and disadvantages
 
 jquary
