@@ -61,3 +61,7 @@ procedure advantages and disadvantages
 
 jquary
 
+Difference in between String, StringBuilder, StringBuffer.
+Java memory management.
+Java heap and stack memory.
+java heap memory and String pool.
